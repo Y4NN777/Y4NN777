@@ -124,6 +124,4 @@ Faith in JESUS-CHRIST · Teaching CS · FIFA Gamer · Rap lyricist · Sound engi
 
 **~TheY4NN**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,8,12&height=100&section=footer&animation=fadeIn" width="100%"/>
 
-</div>
