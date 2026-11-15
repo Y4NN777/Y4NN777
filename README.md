@@ -43,9 +43,6 @@
 
 <div align="left">
   <img src="https://streak-stats.demolab.com?user=Y4NN777&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Y4NN777&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Y4NN777&theme=tokyonight" />
 </div>
 
 ---
