@@ -19,15 +19,16 @@
 
 ## Main tools
 
-**Languages:** [Python](https://www.python.org/) · [Go](https://go.dev/) · [TypeScript](https://www.typescriptlang.org/) · [C](https://en.cppreference.com/w/c.html) · [Bash](https://www.gnu.org/software/bash/)
-
-**Systems and infrastructure:** [Linux](https://www.kernel.org/) · [Docker](https://www.docker.com/) · [Docker Swarm](https://docs.docker.com/engine/swarm/) · [Apache CloudStack](https://cloudstack.apache.org/)
-
-**Automation:** [GitOps](https://opengitops.dev/) · [Ansible](https://docs.ansible.com/) · [Makefile](https://www.gnu.org/software/make/)
-
-**Data:** [PostgreSQL](https://www.postgresql.org/) · [Redis](https://redis.io/)
-
-**CI:** [GitHub Actions](https://github.com/features/actions) · [GitLab CI](https://docs.gitlab.com/ci/) · [Travis CI](https://www.travis-ci.com/)
+<table>
+<thead><tr><th align="left">Area</th><th align="left">Tools</th></tr></thead>
+<tbody>
+<tr><td><strong>Languages</strong></td><td><a href="https://www.python.org/">Python</a> · <a href="https://go.dev/">Go</a> · <a href="https://www.typescriptlang.org/">TypeScript</a> · <a href="https://en.cppreference.com/w/c.html">C</a> · <a href="https://www.gnu.org/software/bash/">Bash</a></td></tr>
+<tr><td><strong>Systems &amp; infrastructure</strong></td><td><a href="https://www.kernel.org/">Linux</a> · <a href="https://www.docker.com/">Docker</a> · <a href="https://docs.docker.com/engine/swarm/">Docker Swarm</a> · <a href="https://cloudstack.apache.org/">Apache CloudStack</a></td></tr>
+<tr><td><strong>Automation</strong></td><td><a href="https://opengitops.dev/">GitOps</a> · <a href="https://docs.ansible.com/">Ansible</a> · <a href="https://www.gnu.org/software/make/">Makefile</a></td></tr>
+<tr><td><strong>Data</strong></td><td><a href="https://www.postgresql.org/">PostgreSQL</a> · <a href="https://redis.io/">Redis</a></td></tr>
+<tr><td><strong>CI</strong></td><td><a href="https://github.com/features/actions">GitHub Actions</a> · <a href="https://docs.gitlab.com/ci/">GitLab CI</a> · <a href="https://www.travis-ci.com/">Travis CI</a></td></tr>
+</tbody>
+</table>
 
 ---
 

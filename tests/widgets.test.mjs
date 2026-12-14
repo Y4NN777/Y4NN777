@@ -55,7 +55,7 @@ test('the original profile sections and decorative widgets remain in place',asyn
  const {readFile}=await import('node:fs/promises');const readme=await readFile('README.md','utf8');
  assert.deepEqual(readme.split('\n').filter(x=>x.startsWith('## ')),['## Main tools','## Stats','## Beyond Engineering','## Reach me at']);
  for(const source of ['media1.giphy.com','media.giphy.com','readme-typing-svg.herokuapp.com','user-badge.committers.top'])assert(readme.includes(source));
- for(const tool of ['Python','Go','TypeScript','C','Bash','Linux','Redis','PostgreSQL','Docker','Docker Swarm','Apache CloudStack','Ansible','GitOps','Makefile','GitHub Actions','GitLab CI','Travis CI'])assert(readme.includes(`[${tool}]`));
+ for(const tool of ['Python','Go','TypeScript','C','Bash','Linux','Redis','PostgreSQL','Docker','Docker Swarm','Apache CloudStack','Ansible','GitOps','Makefile','GitHub Actions','GitLab CI','Travis CI'])assert(readme.includes(`>${tool}</a>`));
  assert.equal((readme.match(/img.shields.io/g)||[]).length,3);
 });
 
