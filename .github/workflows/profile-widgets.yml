@@ -4,18 +4,18 @@ on:
   push:
     paths:
       - scripts/**
-      - tests/widgets.test.mjs
+      - tests/**
+      - worker/**
       - widgets/**
       - .github/workflows/profile-widgets.yml
   pull_request:
     paths:
       - README.md
       - scripts/**
-      - tests/widgets.test.mjs
+      - tests/**
+      - worker/**
       - widgets/**
       - .github/workflows/profile-widgets.yml
-  schedule:
-    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -33,35 +33,4 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22'
-      - run: node --test tests/widgets.test.mjs
-
-  refresh:
-    if: github.event_name != 'pull_request'
-    needs: validate
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    env:
-      WIDGET_OUTPUT: widget-output
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
-        with:
-          node-version: '22'
-      - name: Prepare the independent asset branch
-        shell: bash
-        run: bash scripts/prepare-widget-branch.sh
-      - name: Collect GitHub data and render cards
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: node scripts/widgets.mjs
-      - name: Publish only the complete successful snapshot
-        shell: bash
-        run: |
-          git -C "$WIDGET_OUTPUT" config user.name Y4NN777
-          git -C "$WIDGET_OUTPUT" config user.email axel.studiesmail@gmail.com
-          git -C "$WIDGET_OUTPUT" add -- streak.svg activity.svg stats.json
-          if ! git -C "$WIDGET_OUTPUT" diff --cached --quiet; then
-            git -C "$WIDGET_OUTPUT" commit -m "chore: refresh profile widget data"
-            git -C "$WIDGET_OUTPUT" push origin HEAD:profile-widgets
-          fi
+      - run: node --test tests/*.test.mjs

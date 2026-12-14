@@ -58,20 +58,3 @@ test('the original profile sections and decorative widgets remain in place',asyn
  for(const tool of ['Python','Go','TypeScript','C','Bash','Linux','Redis','PostgreSQL','Docker','Docker Swarm','Apache CloudStack','Ansible','GitOps','Makefile','GitHub Actions','GitLab CI','Travis CI'])assert(readme.includes(`>${tool}</a>`));
  assert.equal((readme.match(/img.shields.io/g)||[]).length,3);
 });
-
-test('asset branch bootstrap does not confuse a matching feature branch with the output branch',async()=>{
- const {mkdtemp,rm}=await import('node:fs/promises');const {tmpdir}=await import('node:os');const {join,resolve}=await import('node:path');const {execFileSync}=await import('node:child_process');
- const root=await mkdtemp(join(tmpdir(),'profile-widget-git-')),script=resolve('scripts/prepare-widget-branch.sh');
- const git=(cwd,...args)=>execFileSync('git',args,{cwd,stdio:'pipe'}).toString().trim();
- try{
-  const remote=join(root,'remote.git'),source=join(root,'source'),output=join(root,'output');
-  git(root,'init','--bare',remote);git(root,'init',source);git(source,'config','user.name','Y4NN777');git(source,'config','user.email','axel.studiesmail@gmail.com');
-  git(source,'commit','--allow-empty','-m','test: initialize branch fixture');git(source,'remote','add','origin',remote);git(source,'push','origin','HEAD:refs/heads/feat/profile-widgets');
-  execFileSync('bash',[script],{cwd:source,env:{...process.env,WIDGET_OUTPUT:output},stdio:'pipe'});
-  assert.equal(git(output,'branch','--show-current'),'profile-widgets');
-  git(output,'commit','--allow-empty','-m','test: initialize widget fixture');git(output,'push','origin','HEAD:refs/heads/profile-widgets');
-  const expected=git(output,'rev-parse','HEAD');git(source,'worktree','remove',output);git(source,'branch','-D','profile-widgets');
-  execFileSync('bash',[script],{cwd:source,env:{...process.env,WIDGET_OUTPUT:output},stdio:'pipe'});
-  assert.equal(git(output,'rev-parse','HEAD'),expected);
- }finally{await rm(root,{recursive:true,force:true});}
-});
