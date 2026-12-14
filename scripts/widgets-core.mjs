@@ -50,7 +50,7 @@ export async function collect(request,login,now=new Date()){
   if(repos.pageInfo.hasNextPage&&(!after||cursors.has(after)))throw Error('Invalid repository pagination');
   if(after)cursors.add(after);
  }while(after);
- return {schemaVersion:1,login:user.login,updatedAt:now.toISOString(),timezone:'UTC',period:{from:`${year}-01-01`,to:today},history:{from:created,to:today},visibility:'Activity visible to the workflow token; private repository details are never exported.',activity,stars,followers:integer(user.followers.totalCount),totalContributions:calendar.reduce((sum,d)=>sum+integer(d.contributionCount),0),streak:streaks(calendar,today)};
+ return {schemaVersion:1,login:user.login,updatedAt:now.toISOString(),timezone:'UTC',period:{from:`${year}-01-01`,to:today},history:{from:created,to:today},visibility:'Activity visible to the API token; private repository details are never exported.',activity,stars,followers:integer(user.followers.totalCount),totalContributions:calendar.reduce((sum,d)=>sum+integer(d.contributionCount),0),streak:streaks(calendar,today)};
 }
 
 export function renderCards(s,config){

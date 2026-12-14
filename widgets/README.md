@@ -20,10 +20,12 @@ node scripts/widgets.mjs
 - The activity card covers January 1 through the collection date in UTC. Commits, PRs, reviews and issues are the totals returned by GitHub's `contributionsCollection` for that interval. They are not lifetime totals or a repository-wide commit count.
 - The streak card covers the account creation date through today, using a complete calendar collected one year at a time. The current streak may end yesterday while today is unfinished. A missing calendar day causes the refresh to fail instead of guessing. The longest streak is measured over that full interval.
 - Stars are the sum across all personally owned public repositories excluding forks. Organization repositories and private repository stars are excluded. Followers are the current public count.
-- Activity visibility is determined by the workflow token. Publicly visible anonymous private-contribution aggregates may be included by GitHub; private repository names, code, descriptions and event details are never queried or exported. A personal token may produce different activity totals. A dedicated public-read token is used by the dynamic service. CI does not need a token for its isolated tests.
+- Activity visibility is determined by the API token. Publicly visible anonymous private-contribution aggregates may be included by GitHub; private repository names, code, descriptions and event details are never queried or exported. A personal token may produce different activity totals. A dedicated public-read token is used by the dynamic service. CI does not need a token for its isolated tests.
 - `stats.json` contains only identity, periods, aggregate counts, streak dates, visibility and collection time. It never contains credentials or repository names.
 
 ## Dynamic service
+
+Production: https://y4nn-profile-widgets.y4nn-dev.workers.dev/
 
 `worker/worker.mjs` serves `/streak.svg`, `/activity.svg`, `/stats.json` and a direct HTML view at `/`. It imports the same model and renderer from `scripts/widgets-core.mjs`. There is no scheduled snapshot publisher. CI validates the code with `node --test tests/*.test.mjs`.
 

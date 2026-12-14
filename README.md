@@ -35,8 +35,15 @@
 ## Stats
 
 <div align="left">
-  <img src="https://streak-stats.demolab.com?user=Y4NN777&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" alt="GitHub contribution streak for Y4NN777" />
+  <a href="https://y4nn-profile-widgets.y4nn-dev.workers.dev/">
+    <img src="https://y4nn-profile-widgets.y4nn-dev.workers.dev/streak.svg" width="495" alt="GitHub contributions, current streak and longest streak, with the collection time in UTC" />
+  </a>
+  <a href="https://y4nn-profile-widgets.y4nn-dev.workers.dev/">
+    <img src="https://y4nn-profile-widgets.y4nn-dev.workers.dev/activity.svg" width="495" alt="GitHub contributions, commits, pull requests, reviews, issues and public repository stars, with the reporting period" />
+  </a>
 </div>
+
+<p><a href="https://y4nn-profile-widgets.y4nn-dev.workers.dev/">Live view</a> · <a href="https://y4nn-profile-widgets.y4nn-dev.workers.dev/stats.json">Source data</a> · <a href="widgets/README.md">Customize the widgets</a><br /><sub>Collected on demand, with a shared cache of up to 30 seconds. GitHub may cache README images; the live view refreshes directly.</sub></p>
 
 ---
 
