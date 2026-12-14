@@ -19,7 +19,7 @@ export function createHandler({fetcher=fetch,now=()=>new Date(),cache=null}={}){
    for(const key of ['background','text','muted','accent'])if(url.searchParams.has(key)){
     const value=url.searchParams.get(key);if(!/^[a-f0-9]{6}$/i.test(value))return new Response('Invalid theme color',{status:400,headers:responseHeaders});themed.theme[key]=value;
    }
-   const key=new Request(url.origin+'/internal/snapshot/v2');
+   const key=new Request(url.origin+'/internal/snapshot/five-months');
    const cached=cache?await cache.match(key):null;
    let snapshot;
    if(cached){snapshot=await cached.json();headers['x-widget-cache']='HIT';}

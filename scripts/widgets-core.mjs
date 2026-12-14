@@ -22,10 +22,10 @@ export function streaks(input,today){
  return {current,longest};
 }
 
-export function recentCalendar(input,today){
+export function recentCalendar(input,today,months=5){
  streaks(input,today);
  const end=new Date(today+'T00:00:00Z');
- const start=new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth()-3,1));
+ const start=new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth()-months,1));
  const last=new Date(Date.UTC(start.getUTCFullYear(),start.getUTCMonth()+1,0)).getUTCDate();
  start.setUTCDate(Math.min(end.getUTCDate(),last));
  const cutoff=iso(start),days=input.filter(d=>d.date>=cutoff&&d.date<=today).map(d=>({date:d.date,count:integer(d.contributionCount)})).sort((a,b)=>a.date.localeCompare(b.date));
