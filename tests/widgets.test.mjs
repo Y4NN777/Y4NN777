@@ -58,3 +58,22 @@ test('the original profile sections and decorative widgets remain in place',asyn
  for(const tool of ['Python','Go','TypeScript','C','Bash','Linux','Redis','PostgreSQL','Docker','Docker Swarm','Apache CloudStack','Ansible','GitOps','Makefile','GitHub Actions','GitLab CI','Travis CI'])assert(readme.includes(`>${tool}</a>`));
  assert.equal((readme.match(/img.shields.io/g)||[]).length,3);
 });
+
+test('recent calendar publishes only the trailing three calendar months and their exact daily total',async()=>{
+ const start='2026-08-31',today='2026-12-12',all=days(Array.from({length:104},(_,i)=>i%7===0?2:0),start);
+ const source=async(query)=>{
+  if(query.includes('ProfileIdentity'))return {user:{login:'alice',createdAt:start+'T00:00:00Z',followers:{totalCount:0}}};
+  if(query.includes('ProfileRepositories'))return {user:{repositories:{nodes:[],pageInfo:{hasNextPage:false,endCursor:null}}}};
+  return {user:{contributionsCollection:{totalCommitContributions:0,totalPullRequestContributions:0,totalPullRequestReviewContributions:0,totalIssueContributions:0,contributionCalendar:{weeks:[{contributionDays:all}]}}}};
+ };
+ const s=await collect(source,'alice',new Date(today+'T12:00:00Z'));
+ assert.deepEqual(s.calendar.period,{from:'2026-09-12',to:today});
+ assert.equal(s.calendar.days[0].date,'2026-09-12');assert.equal(s.calendar.days.at(-1).date,today);
+ assert.equal(s.calendar.total,s.calendar.days.reduce((sum,d)=>sum+d.count,0));
+ assert(s.calendar.days.every(d=>Object.keys(d).sort().join(',')==='count,date'));
+});
+test('three-month windows clamp month-end dates rather than rolling into the next month',async()=>{
+ const {recentCalendar}=await import('../scripts/widgets-core.mjs');
+ const s=recentCalendar(days(Array(93).fill(1),'2026-02-28'),'2026-05-31');
+ assert.equal(s.period.from,'2026-02-28');assert.equal(s.days.length,93);assert.equal(s.total,93);
+});

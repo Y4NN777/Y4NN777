@@ -21,7 +21,7 @@ node scripts/widgets.mjs
 - The streak card covers the account creation date through today, using a complete calendar collected one year at a time. The current streak may end yesterday while today is unfinished. A missing calendar day causes the refresh to fail instead of guessing. The longest streak is measured over that full interval.
 - Stars are the sum across all personally owned public repositories excluding forks. Organization repositories and private repository stars are excluded. Followers are the current public count.
 - Activity visibility is determined by the API token. Publicly visible anonymous private-contribution aggregates may be included by GitHub; private repository names, code, descriptions and event details are never queried or exported. A personal token may produce different activity totals. A dedicated public-read token is used by the dynamic service. CI does not need a token for its isolated tests.
-- `stats.json` contains only identity, periods, aggregate counts, streak dates, visibility and collection time. It never contains credentials or repository names.
+- `stats.json` contains identity, periods, aggregate counts, streak dates, visibility, collection time and the recent contribution calendar. The calendar contains only daily dates and counts for the last three calendar months, with month ends clamped correctly. The complete account history is used for streak calculation and is not exported as daily records. It never contains credentials or repository names.
 
 ## Dynamic service
 
@@ -40,7 +40,7 @@ Requests collect the current GitHub data. Concurrent cards share one collection,
 
 GitHub can still cache README images, and GitHub itself may delay counting new contributions. A second-by-second guarantee inside a README is not possible. Use the direct view to bypass the README image proxy. Both SVG cards show the collection timestamp. Missing authentication, rate limits and incomplete upstream results return HTTP 503 with an unavailable message, never invented zero counters or a false successful update time.
 
-The theme can also be overridden per image using validated six-digit `background`, `text`, `muted` and `accent` query parameters. For example: `/streak.svg?accent=8EA5FF&background=151619`. The username and counters remain controlled by the server configuration. A source record contains no credentials, repository names or raw API output.
+The theme can also be overridden per image using validated six-digit `background`, `text`, `muted` and `accent` query parameters. For example: `/streak.svg?accent=8EA5FF&background=151619`. The username and counters remain controlled by the server configuration. A source record contains no credentials, repository names or raw API output. The public JSON supports cross-origin read-only requests so the personal website can render its own accessible calendar without exposing a token.
 
 The external ranking, animated banner, GIFs and contact badges remain external services. Their availability is independent of these generated cards. The committers.top ranking is a third-party measure, not a GitHub-native statistic.
 

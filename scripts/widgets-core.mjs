@@ -22,6 +22,17 @@ export function streaks(input,today){
  return {current,longest};
 }
 
+export function recentCalendar(input,today){
+ streaks(input,today);
+ const end=new Date(today+'T00:00:00Z');
+ const start=new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth()-3,1));
+ const last=new Date(Date.UTC(start.getUTCFullYear(),start.getUTCMonth()+1,0)).getUTCDate();
+ start.setUTCDate(Math.min(end.getUTCDate(),last));
+ const cutoff=iso(start),days=input.filter(d=>d.date>=cutoff&&d.date<=today).map(d=>({date:d.date,count:integer(d.contributionCount)})).sort((a,b)=>a.date.localeCompare(b.date));
+ if(!days.length)throw Error('Recent contribution calendar unavailable');
+ return {period:{from:days[0].date,to:today},days,total:days.reduce((sum,d)=>sum+d.count,0)};
+}
+
 export async function collect(request,login,now=new Date()){
  const identity=await request(`query ProfileIdentity($login:String!){user(login:$login){login createdAt followers{totalCount}}}`,{login});
  const user=identity.user;if(!user)throw Error('GitHub user unavailable');
@@ -50,7 +61,7 @@ export async function collect(request,login,now=new Date()){
   if(repos.pageInfo.hasNextPage&&(!after||cursors.has(after)))throw Error('Invalid repository pagination');
   if(after)cursors.add(after);
  }while(after);
- return {schemaVersion:1,login:user.login,updatedAt:now.toISOString(),timezone:'UTC',period:{from:`${year}-01-01`,to:today},history:{from:created,to:today},visibility:'Activity visible to the API token; private repository details are never exported.',activity,stars,followers:integer(user.followers.totalCount),totalContributions:calendar.reduce((sum,d)=>sum+integer(d.contributionCount),0),streak:streaks(calendar,today)};
+ return {schemaVersion:2,calendar:recentCalendar(calendar,today),login:user.login,updatedAt:now.toISOString(),timezone:'UTC',period:{from:`${year}-01-01`,to:today},history:{from:created,to:today},visibility:'Activity visible to the API token; private repository details are never exported.',activity,stars,followers:integer(user.followers.totalCount),totalContributions:calendar.reduce((sum,d)=>sum+integer(d.contributionCount),0),streak:streaks(calendar,today)};
 }
 
 export function renderCards(s,config){

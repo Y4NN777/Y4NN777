@@ -49,3 +49,10 @@ test('direct view offers periodic refresh and a manual refresh button',async()=>
  assert.equal(r.status,200);assert(body.includes('Refresh now'));assert(body.includes('setInterval(refresh,30000)'));assert(body.includes('no-store'));
  assert(r.headers.get('content-security-policy').includes("frame-ancestors 'none'"));
 });
+
+test('the public website can read daily counts without receiving credentials or repository records',async()=>{
+ const a=api(),handle=createHandler({...a,now});const r=await handle(request('/stats.json'),env);
+ assert.equal(r.headers.get('access-control-allow-origin'),'*');
+ const data=await r.json();assert.equal(data.schemaVersion,2);assert.equal(data.calendar.total,2);
+ assert.equal(data.calendar.days.length,3);assert.equal(JSON.stringify(data).includes('private-test-secret'),false);
+});

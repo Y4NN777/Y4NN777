@@ -1,6 +1,6 @@
 import { collect, renderCards } from '../scripts/widgets-core.mjs';
 
-const responseHeaders={'cache-control':'no-store','x-content-type-options':'nosniff','referrer-policy':'no-referrer'};
+const responseHeaders={'cache-control':'no-store','x-content-type-options':'nosniff','referrer-policy':'no-referrer','access-control-allow-origin':'*'};
 const xml=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 const failure=message=>`<svg xmlns="http://www.w3.org/2000/svg" width="495" height="100" viewBox="0 0 495 100" role="img"><title>GitHub metrics unavailable</title><rect width="495" height="100" rx="10" fill="#0D1117"/><g fill="#C9D1D9" font-family="sans-serif"><text x="20" y="38">GitHub metrics unavailable</text><text x="20" y="68" font-size="12">${xml(message)}</text></g></svg>`;
 
@@ -19,7 +19,7 @@ export function createHandler({fetcher=fetch,now=()=>new Date(),cache=null}={}){
    for(const key of ['background','text','muted','accent'])if(url.searchParams.has(key)){
     const value=url.searchParams.get(key);if(!/^[a-f0-9]{6}$/i.test(value))return new Response('Invalid theme color',{status:400,headers:responseHeaders});themed.theme[key]=value;
    }
-   const key=new Request(url.origin+'/internal/snapshot');
+   const key=new Request(url.origin+'/internal/snapshot/v2');
    const cached=cache?await cache.match(key):null;
    let snapshot;
    if(cached){snapshot=await cached.json();headers['x-widget-cache']='HIT';}
