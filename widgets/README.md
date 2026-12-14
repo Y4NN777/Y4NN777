@@ -1,6 +1,6 @@
 # Profile widgets
 
-The profile keeps its original section order, GIFs, typing banner, tool badges, contact badges and committers.top badge. Only the Stats cards are generated here.
+The profile keeps its original section order, GIFs, typing banner, contact badges and committers.top badge. Tools are grouped as plain links, as requested by the owner. Only the Stats cards are generated here.
 
 ## Customize
 

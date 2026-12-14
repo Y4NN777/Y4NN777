@@ -19,27 +19,15 @@
 
 ## Main tools
 
-<div align="left">
+**Languages:** [Python](https://www.python.org/) · [Go](https://go.dev/) · [TypeScript](https://www.typescriptlang.org/) · [C](https://en.cppreference.com/w/c.html) · [Bash](https://www.gnu.org/software/bash/)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Docker Swarm](https://img.shields.io/badge/Docker_Swarm-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Apache CloudStack](https://img.shields.io/badge/Apache_CloudStack-2AA5DC?style=for-the-badge&logo=apachecloudstack&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![GitOps](https://img.shields.io/badge/GitOps-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Makefile](https://img.shields.io/badge/Makefile-6D00CC?style=for-the-badge&logo=gnu&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![TravisCI](https://img.shields.io/badge/travis%20ci-%232B2F33.svg?style=for-the-badge&logo=travis&logoColor=white)
+**Systems and infrastructure:** [Linux](https://www.kernel.org/) · [Docker](https://www.docker.com/) · [Docker Swarm](https://docs.docker.com/engine/swarm/) · [Apache CloudStack](https://cloudstack.apache.org/)
 
-</div>
+**Automation:** [GitOps](https://opengitops.dev/) · [Ansible](https://docs.ansible.com/) · [Makefile](https://www.gnu.org/software/make/)
+
+**Data:** [PostgreSQL](https://www.postgresql.org/) · [Redis](https://redis.io/)
+
+**CI:** [GitHub Actions](https://github.com/features/actions) · [GitLab CI](https://docs.gitlab.com/ci/) · [Travis CI](https://www.travis-ci.com/)
 
 ---
 
