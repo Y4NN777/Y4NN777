@@ -5,9 +5,11 @@
 <p><em>Open-source advocate · research and development at <a href="https://y7labs.studio/en">Y7 Labs</a> · new contributor at <a href="https://github.com/codehubbers">CodeHubbers</a> · Co-organizer at <a href="https://gdg.community.dev/gdg-ouaga/">GDG Ouaga</a></em></p>
 
 <div align="left">
+  <p>Keeping it simple :) </p>
   <ul>
     <li><i>Design. </i></li>
     <li><i>Build.  </i></li>
+    <li><i>Ship.  </i></li>
     <li><i>Ship.  </i></li>
     <li><i>Improve.  </i></li>
   </ul>
