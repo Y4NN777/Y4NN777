@@ -1,0 +1,14 @@
+{
+  "login": "Y4NN777",
+  "theme": {
+    "background": "0D1117",
+    "text": "C9D1D9",
+    "muted": "8B949E",
+    "accent": "00BFFF"
+  },
+  "titles": {
+    "streak": "Contribution streak",
+    "activity": "GitHub activity"
+  },
+  "metrics": ["contributions", "commits", "pullRequests", "reviews", "issues", "stars"]
+}

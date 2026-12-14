@@ -1,8 +1,8 @@
-<h1>Hi, I’m Yanis; <i>aka Y4NN</i></h1>
+<h1>Hi, I’m Yanis, <i>aka Y4NN.</i></h1>
 <img align='right' src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXNjZm4xdWgxNjU1MGw3c2d3NTR2dGRmYnRnZnZhMDl0bXRvYmwzaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/C4NdKtRaQE9m8/giphy.gif" width="230" alt="Developer at work">
 <p><em>Software Engineer at <a href="https://aiobi.world/">Aïobi</a> (Systems &amp; Platform) <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30" alt=""></em></p>
-<p>Software engineer and independent AI researcher from Burkina Faso. I build tools that make developers’ lives easier and share what I learn.</p>
-<p><em>Open-source advocate · Building at <a href="https://y7labs.studio/en">Y7 Labs</a> · Core contributor at <a href="https://github.com/codehubbers">CodeHubbers</a> · Co-organizer at <a href="https://gdg.community.dev/gdg-ouaga/">GDG Ouaga</a></em></p>
+<p>Software engineer and independent AI researcher from Burkina Faso. I focus on backend systems, platform engineering and developer tooling. I build tools that make developers’ lives easier and share what I learn.</p>
+<p><em>Open-source advocate · Independent research and development at <a href="https://y7labs.studio/en">Y7 Labs</a> · Core contributor at <a href="https://github.com/codehubbers">CodeHubbers</a> · Co-organizer at <a href="https://gdg.community.dev/gdg-ouaga/">GDG Ouaga</a></em></p>
 
 <div align="left">
   <img
@@ -19,22 +19,16 @@
 
 ## Main tools
 
-<div align="left">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![TravisCI](https://img.shields.io/badge/travis%20ci-%232B2F33.svg?style=for-the-badge&logo=travis&logoColor=white)
-
-</div>
+<table>
+<thead><tr><th align="left">Area</th><th align="left">Tools</th></tr></thead>
+<tbody>
+<tr><td><strong>Languages</strong></td><td><a href="https://www.python.org/">Python</a> · <a href="https://go.dev/">Go</a> · <a href="https://www.typescriptlang.org/">TypeScript</a> · <a href="https://en.cppreference.com/w/c.html">C</a> · <a href="https://www.gnu.org/software/bash/">Bash</a></td></tr>
+<tr><td><strong>Systems &amp; infrastructure</strong></td><td><a href="https://www.kernel.org/">Linux</a> · <a href="https://www.docker.com/">Docker</a> · <a href="https://docs.docker.com/engine/swarm/">Docker Swarm</a> · <a href="https://cloudstack.apache.org/">Apache CloudStack</a></td></tr>
+<tr><td><strong>Automation</strong></td><td><a href="https://opengitops.dev/">GitOps</a> · <a href="https://docs.ansible.com/">Ansible</a> · <a href="https://www.gnu.org/software/make/">Makefile</a></td></tr>
+<tr><td><strong>Data</strong></td><td><a href="https://www.postgresql.org/">PostgreSQL</a> · <a href="https://redis.io/">Redis</a></td></tr>
+<tr><td><strong>CI</strong></td><td><a href="https://github.com/features/actions">GitHub Actions</a> · <a href="https://docs.gitlab.com/ci/">GitLab CI</a> · <a href="https://www.travis-ci.com/">Travis CI</a></td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -70,7 +64,7 @@ Faith in JESUS-CHRIST · Teaching CS · FIFA Gamer · Rap lyricist · Sound engi
 
 <div align="left">
 
-~ Building to serve higher purpose.
+Building useful tools, sharing knowledge and serving a higher purpose.
 
 **~TheY4NN**
 
