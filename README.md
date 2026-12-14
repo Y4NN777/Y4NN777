@@ -10,7 +10,7 @@
     <li><i>Design. </i></li>
     <li><i>Build.  </i></li>
     <li><i>Ship.  </i></li>
-    <li><i>Ship.  </i></li>
+    <li><i>Observe.  </i></li>
     <li><i>Improve.  </i></li>
   </ul>
    
