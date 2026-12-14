@@ -3,14 +3,14 @@ name: Profile widgets
 on:
   push:
     paths:
-      - scripts/widgets.mjs
+      - scripts/**
       - tests/widgets.test.mjs
       - widgets/**
       - .github/workflows/profile-widgets.yml
   pull_request:
     paths:
       - README.md
-      - scripts/widgets.mjs
+      - scripts/**
       - tests/widgets.test.mjs
       - widgets/**
       - .github/workflows/profile-widgets.yml
@@ -50,14 +50,7 @@ jobs:
           node-version: '22'
       - name: Prepare the independent asset branch
         shell: bash
-        run: |
-          if git ls-remote --exit-code --heads origin profile-widgets > /dev/null; then
-            git fetch --depth=1 origin profile-widgets
-            git worktree add -b profile-widgets "$WIDGET_OUTPUT" FETCH_HEAD
-          else
-            git worktree add --detach "$WIDGET_OUTPUT"
-            git -C "$WIDGET_OUTPUT" switch --orphan profile-widgets
-          fi
+        run: bash scripts/prepare-widget-branch.sh
       - name: Collect GitHub data and render cards
         env:
           GH_TOKEN: ${{ github.token }}
