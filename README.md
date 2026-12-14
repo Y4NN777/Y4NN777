@@ -2,13 +2,16 @@
 <img align='right' src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXNjZm4xdWgxNjU1MGw3c2d3NTR2dGRmYnRnZnZhMDl0bXRvYmwzaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/C4NdKtRaQE9m8/giphy.gif" width="230" alt="Developer at work">
 <p><em>Software Engineer at <a href="https://aiobi.world/">Aïobi</a> (Systems &amp; Platform) <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30" alt=""></em></p>
 <p>Software engineer and self-taught AI researcher from Burkina Faso. I focus on backend systems, platform engineering and developer tooling. I build tools that make developers’ lives easier and share what I learn.</p>
-<p><em>Open-source advocate · Independent research and development at <a href="https://y7labs.studio/en">Y7 Labs</a> · Core contributor at <a href="https://github.com/codehubbers">CodeHubbers</a> · Co-organizer at <a href="https://gdg.community.dev/gdg-ouaga/">GDG Ouaga</a></em></p>
+<p><em>Open-source advocate · research and development at <a href="https://y7labs.studio/en">Y7 Labs</a> · Core contributor at <a href="https://github.com/codehubbers">CodeHubbers</a> · Co-organizer at <a href="https://gdg.community.dev/gdg-ouaga/">GDG Ouaga</a></em></p>
 
 <div align="left">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=9000&pause=400&color=0077B6&width=900&height=45&lines=Design.+Build.+Ship.+Observe.+Improve."
-    alt="Design. Build. Ship. Observe. Improve."
-  />
+  <ul>
+    <li><i>Design. </i></li>
+    <li><i>Build.  </i></li>
+    <li><i>Ship.  </i></li>
+    <li><i>Improve.  </i></li>
+  </ul>
+   
 </div>
 
 <br/>
