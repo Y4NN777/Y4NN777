@@ -1,8 +1,9 @@
 <h1>Hi, I’m Yanis, <i>aka Y4NN.</i></h1>
 <img align='right' src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXNjZm4xdWgxNjU1MGw3c2d3NTR2dGRmYnRnZnZhMDl0bXRvYmwzaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/C4NdKtRaQE9m8/giphy.gif" width="230" alt="Developer at work">
 <p><em>Software Engineer at <a href="https://aiobi.world/">Aïobi</a> (Systems &amp; Platform) <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30" alt=""></em></p>
-<p>Software engineer and self-taught AI researcher from Burkina Faso. I focus on backend systems, platform engineering and developer tooling. I build tools that make developers’ lives easier and share what I learn.</p>
-<p><em>Open-source advocate · research and development at <a href="https://y7labs.studio/en">Y7 Labs</a> · new contributor at <a href="https://github.com/codehubbers">CodeHubbers</a> · Co-organizer at <a href="https://gdg.community.dev/gdg-ouaga/">GDG Ouaga</a></em></p>
+<a href="https://y7labs.studio/en">Y7 Labs</a>
+<a href="http://github.com/codehubbers">CodeHubbers</a> 
+<a href="https://gdg.community.dev/gdg-ouaga/">GDG Ouaga</a></em></p>
 
 <div align="left">
   <p>Keeping it simple :) </p>
